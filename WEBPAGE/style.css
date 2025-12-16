@@ -1,0 +1,202 @@
+/*메인화면*/
+header {
+    background-color: #0F172A;
+    background-size: cover;
+    background-position: center top;
+    background-attachment: fixed;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.card-title {
+  font-family: "Nanum Pen Script", cursive;
+  font-size: large;
+  font-weight: 400;
+  font-style: normal;
+}
+
+ .board-title {
+  font-family: "Gowun Batang", serif;
+  font-size: medium;
+  font-weight: 300;
+  font-style: normal;
+
+ }
+
+/*바로가기*/
+.quick-links {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    z-index: 1050;
+    font-size: 15px;
+    white-space: nowrap;
+}
+.quick-links a {
+    color: white;
+    text-decoration: none;
+    opacity: 0.9;
+    transition: opacity 0.2s;
+}
+.quick-links a:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+.quick-links a:not(:last-child)::after {
+    content: " /";
+    margin: 0.8px;
+    opacity: 0.7;
+}
+
+/*카드*/
+body {
+    font-family: 'Courier New', Courier, monospace;
+}
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+@media (max-width: 992px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 576px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.card {
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  border-color: #8FD8F8;
+}
+.card img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/*footer*/
+footer {
+  font-family: 'Courier New', Courier, monospace;
+}
+
+/*For Seeds*/
+body {
+  font-family: 'Courier New', Courier, monospace;
+  background: #f7f9fc;
+  color: #222;
+}
+
+h2, p, ul, h5, h6 {
+  font-family: "Gowun Batang", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+strong {
+  font-family: "Gowun Batang", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+ ul {
+   list-style: none;
+ }
+
+.card {
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  transition: transform 0.18s ease;
+}
+
+
+header {
+  background: linear-gradient(90deg, #212A3F 0%, #8FD8F8 100%);
+}
+
+.accordion-button {
+  font-size: 0.95rem;
+}
+
+@media (max-width: 576px) {
+  header h1 { font-size: 1.2rem; }
+}
+
+/* 전체 레이아웃 */
+.sidebar {
+    width: 260px;
+    background-color: #ffffff;
+    border-right: 2px solid #e0e0e0;
+    height: 100vh;             
+    position: sticky;          
+    top: 0;
+    overflow-y: auto;           
+}
+
+/* 각 상자 */
+.sidebar-box {
+    padding: 12px;
+    background: #fafafa;
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+}
+
+/* 목록 스타일 */
+.sidebar-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.sidebar-list li {
+    padding: 6px 4px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.sidebar-list li:hover {
+    background-color: #f2f7ff;
+}
+
+ .button {
+  color: #ffffff;
+  background-color: #8FD8F8;
+  width: 135px;
+  border: 2px solid #8FD8F8;
+  border-radius: 5px;
+  font-family: "Gowun Batang", serif;
+  font-size: medium;
+  font-weight: 300;
+  font-style: normal;
+ }
+
+.mini-bottom-btn {
+    position: fixed;
+    bottom: 20px;                 /* 화면 아래에서 20px 위 */
+    left: 50%;                    /* 중앙 */
+    transform: translateX(-50%);  /* 정확한 중앙 정렬 */
+    
+    background: white;
+    color: black;
+    border: 1px solid #ddd;
+    padding: 10px 18px;           /* 버튼 크기 */
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 6px;           /* 약간 둥근 사각형 */
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.15);
+
+    z-index: 9999;                /* 최상단 */
+    transition: 0.2s;
+}
+
+.mini-bottom-btn:hover {
+    background: #f3f3f3;
+}
+
+
